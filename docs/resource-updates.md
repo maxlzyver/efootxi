@@ -1,8 +1,10 @@
 # 安装、资源下载与更新
 
-请按 1.8.1 双语指南下载、覆盖安装并准备资源。[1.8.1 安装指南 / Installation guide](releases/v1.8.1-install.md)
+请按 1.9 安装说明覆盖安装并准备资源。[中文安装提示](releases/v1.9.md#安装提示)
 
-For 1.8.1 downloads, in-place upgrades and resource setup, follow the bilingual guide. [1.8.1 Installation guide](releases/v1.8.1-install.md#english)
+See the 1.9 instructions for in-place upgrades and resource setup. [English installation notes](releases/v1.9-en.md#installation)
+
+早期版本的安装方式见 [1.8.1 安装指南 / Installation guide](releases/v1.8.1-install.md)。
 
 ## V1.7 安装参考
 

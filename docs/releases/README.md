@@ -1,9 +1,10 @@
 # 版本公告
 
-当前正式版为 [1.9](https://github.com/maxlzyver/efootxi/releases/tag/v1.9)。[中文公告](v1.9.md) · [English release notes](v1.9-en.md)
+当前正式版为 2.0。 [正式发布页](https://github.com/maxlzyver/efootxi/releases/tag/v2.0) · [中文公告](v2.0.md) · [English release notes](v2.0-en.md) · [下载与更新指南](v2.0-install.md)
 
 | 版本 | 公告 |
 | --- | --- |
+| V2.0 | [中文](v2.0.md) · [English](v2.0-en.md) · [下载与更新指南](v2.0-install.md) |
 | V1.9 | [中文](v1.9.md) · [English](v1.9-en.md) |
 | V1.8.1 | [GitHub 发布页 / Release](https://github.com/maxlzyver/efootxi/releases/tag/v1.8.1) |
 | V1.8 | [中文](v1.8.md) · [English](v1.8-en.md) |

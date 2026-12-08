@@ -4,7 +4,7 @@
 
 ## V2.0 正式版 · Official Release
 
-**[GitHub 下载 APK](https://github.com/maxlzyver/efootxi/releases/download/v2.0/efootxi-2.0.apk)** · [QQ 闪传](https://qfile.qq.com/q/I8PClMnTag) · [MediaFire](https://www.mediafire.com/file/pamxum59dvx6gu3/efootxi-2.0.apk/file) · [Telegram](https://t.me/efootxi)
+**[GitHub 下载 APK](https://github.com/maxlzyver/efootxi/releases/download/v2.0/efootxi-2.0.apk)** · [QQ 闪传](https://qfile.qq.com/q/xtExgBM9MI) · [MediaFire](https://www.mediafire.com/file/21ehsyxpi9onpsy/efootxi-2.0.apk/file) · [Telegram](https://t.me/efootxi)
 
 [中文公告](docs/releases/v2.0.md) · [English release notes](docs/releases/v2.0-en.md) · [中英双语下载与更新指南](docs/releases/v2.0-install.md) · [正式发布页与 SHA-256](https://github.com/maxlzyver/efootxi/releases/tag/v2.0)
 

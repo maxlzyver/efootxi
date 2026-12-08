@@ -2,17 +2,19 @@
 
 > **开发来源与修改许可**：efootxi 第一版基于 73@**7othree** 的版本开发，已取得修改许可；后续由 maxlzyver 持续修改、维护。
 
-## V1.9 正式版
+## V2.0 正式版 · Official Release
 
-**[GitHub 正式发布 / Official release](https://github.com/maxlzyver/efootxi/releases/tag/v1.9)**
+**[GitHub 下载 APK](https://github.com/maxlzyver/efootxi/releases/download/v2.0/efootxi-2.0.apk)** · [QQ 闪传](https://qfile.qq.com/q/I8PClMnTag) · [MediaFire](https://www.mediafire.com/file/pamxum59dvx6gu3/efootxi-2.0.apk/file) · [Telegram](https://t.me/efootxi)
 
-[1.8 → 1.9 中文公告](docs/releases/v1.9.md) · [1.8 → 1.9 English release notes](docs/releases/v1.9-en.md)
+[中文公告](docs/releases/v2.0.md) · [English release notes](docs/releases/v2.0-en.md) · [中英双语下载与更新指南](docs/releases/v2.0-install.md) · [正式发布页与 SHA-256](https://github.com/maxlzyver/efootxi/releases/tag/v2.0)
 
-1.9 新增四项杯赛，更新 AI 组别、球员与教练、DIY 卡池和大厅音乐。两份公告都附完整球员、教练、DIY 与曲目名单。
+2.0 升级至 11.2.0 内核，接入 Ori／UCL／EPL 三套主题和 26 套经典与特别球衣，更新杯赛、编辑器、球员及教练数据。
 
-需要 Android 9 或更新版本及 64 位 ARM 设备。1.8／1.8.1 玩家可在游戏内更新页取得 1.9，按 Android 提示覆盖安装。首次启动按提示联网准备资源。
+需要 Android 9 或更新版本及 64 位 ARM 设备。已安装 1.9 正式版的玩家可在启动引导页下载 2.0，再按 Android 提示覆盖安装以保留存档。首次打开 2.0 请联网准备资源。
 
-[1.8.1 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8.1) · [1.8 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8) · [1.7 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.7) · [1.6 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.6)
+科乐美 11.2.0 调整了大量资源格式。首次进入 2.0，新装需下载约 **3.71–3.83 GiB** 的资源，从完整 1.9 升级约 **3.35–3.47 GiB**。具体容量取决于主题和本机可复用的文件。 [各主题下载量](docs/releases/v2.0-install.md)
+
+[1.9 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.9) · [1.8.1 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8.1) · [1.8 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8) · [1.7 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.7) · [1.6 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.6)
 
 ## 版本与反馈
 

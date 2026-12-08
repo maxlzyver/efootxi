@@ -1,8 +1,8 @@
 # 安装、资源下载与更新
 
-请按 1.9 安装说明覆盖安装并准备资源。[中文安装提示](releases/v1.9.md#安装提示)
+2.0 支持从 1.9 正式版的启动引导页直接下载更新。也可下载 APK 覆盖安装，完成后联网准备 2.0 资源。 [中英双语下载与更新指南](releases/v2.0-install.md)
 
-See the 1.9 instructions for in-place upgrades and resource setup. [English installation notes](releases/v1.9-en.md#installation)
+You can download the 2.0 update from the setup screen in the official 1.9 release. For a manual upgrade, install the APK over your current app and go online when 2.0 prepares its resources. [Bilingual download and upgrade guide](releases/v2.0-install.md#english)
 
 早期版本的安装方式见 [1.8.1 安装指南 / Installation guide](releases/v1.8.1-install.md)。
 

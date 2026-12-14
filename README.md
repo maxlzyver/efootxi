@@ -2,19 +2,17 @@
 
 > **开发来源与修改许可**：efootxi 第一版基于 73@**7othree** 的版本开发，已取得修改许可；后续由 maxlzyver 持续修改、维护。
 
-## V2.0 正式版 · Official Release
+## V2.1 正式版 · Official Release
 
-**[GitHub 下载 APK](https://github.com/maxlzyver/efootxi/releases/download/v2.0/efootxi-2.0.apk)** · [QQ 闪传](https://qfile.qq.com/q/xtExgBM9MI) · [MediaFire](https://www.mediafire.com/file/21ehsyxpi9onpsy/efootxi-2.0.apk/file) · [Telegram](https://t.me/efootxi)
+[GitHub APK](https://github.com/maxlzyver/efootxi/releases/download/v2.1/efootxi-2.1.apk) · [QQ 闪传](https://qfile.qq.com/q/weG7gI2toe) · [MediaFire](https://www.mediafire.com/file/myt2lf70l1l7d51/efootxi-2.1.apk/file) · [Telegram](https://t.me/efootxi)
 
-[中文公告](docs/releases/v2.0.md) · [English release notes](docs/releases/v2.0-en.md) · [中英双语下载与更新指南](docs/releases/v2.0-install.md) · [正式发布页与 SHA-256](https://github.com/maxlzyver/efootxi/releases/tag/v2.0)
+[中文公告](docs/releases/v2.1.md) · [English release notes](docs/releases/v2.1-en.md) · [中英双语下载与更新指南](docs/releases/v2.1-install.md) · [正式发布页与 SHA-256](https://github.com/maxlzyver/efootxi/releases/tag/v2.1)
 
-2.0 升级至 11.2.0 内核，接入 Ori／UCL／EPL 三套主题和 26 套经典与特别球衣，更新杯赛、编辑器、球员及教练数据。
+2.1 更新了 Ori、UCL、EPL 三套主题的真实球衣，修复欧冠淘汰赛次回合无法开赛的问题，减少覆盖更新后的存储占用，并改善 Android 9 和 10 的启动兼容性。本期同步 87 张球员卡和 12 名教练。
 
-需要 Android 9 或更新版本及 64 位 ARM 设备。已安装 1.9 正式版的玩家可在启动引导页下载 2.0，再按 Android 提示覆盖安装以保留存档。首次打开 2.0 请联网准备资源。
+需要 Android 9 或更新版本及 64 位 ARM 设备。已安装 2.0 正式版的玩家可在启动页下载应用更新，或直接覆盖安装 2.1。请勿卸载旧版或清除应用数据。首次打开请联网，沿用原主题且 2.0 资源完整时约需下载 **319.90 MiB** 资源，全新安装约需 **3.70–3.83 GiB**。APK 另计。
 
-科乐美 11.2.0 调整了大量资源格式。首次进入 2.0，新装需下载约 **3.71–3.83 GiB** 的资源，从完整 1.9 升级约 **3.35–3.47 GiB**。具体容量取决于主题和本机可复用的文件。 [各主题下载量](docs/releases/v2.0-install.md)
-
-[1.9 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.9) · [1.8.1 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8.1) · [1.8 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8) · [1.7 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.7) · [1.6 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.6)
+[2.0 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v2.0) · [1.9 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.9) · [1.8.1 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8.1) · [1.8 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.8) · [1.7 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.7) · [1.6 发布页](https://github.com/maxlzyver/efootxi/releases/tag/v1.6)
 
 ## 版本与反馈
 

@@ -1,5 +1,13 @@
 # 安装、资源下载与更新
 
+## V2.1
+
+已安装 2.0 正式版的玩家可在启动页下载应用更新，或直接覆盖安装 2.1。请勿卸载旧版或清除应用数据。首次打开请联网，沿用原主题且 2.0 资源完整时约需下载 **319.90 MiB** 资源，全新安装约需 **3.70–3.83 GiB**。APK 另计。 [中英双语下载与更新指南](releases/v2.1-install.md)
+
+If you have the official 2.0 release, update from the setup screen or install 2.1 over it. Keep your app data and saves. Go online for the first launch. With the same theme and complete 2.0 resources, expect about **319.90 MiB** of downloads. A fresh install needs **3.70–3.83 GiB**. The APK is a separate download. [Download and upgrade guide](releases/v2.1-install.md#english)
+
+## V2.0
+
 2.0 支持从 1.9 正式版的启动引导页直接下载更新。也可下载 APK 覆盖安装，完成后联网准备 2.0 资源。 [中英双语下载与更新指南](releases/v2.0-install.md)
 
 You can download the 2.0 update from the setup screen in the official 1.9 release. For a manual upgrade, install the APK over your current app and go online when 2.0 prepares its resources. [Bilingual download and upgrade guide](releases/v2.0-install.md#english)
